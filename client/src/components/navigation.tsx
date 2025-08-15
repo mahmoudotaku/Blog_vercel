@@ -1,5 +1,5 @@
 import { Link, useLocation } from "wouter";
-import { Home, Bot, ArrowLeft } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 
 export default function Navigation() {
   const [location] = useLocation();
@@ -18,23 +18,11 @@ export default function Navigation() {
           </div>
           <div className="flex space-x-4">
             <Link href="/">
-              <button className={`px-4 py-2 rounded-lg transition-all duration-300 flex items-center space-x-2 ${
-                location === "/" 
-                  ? "bg-[var(--accent-blue)] text-white" 
-                  : "hover:bg-[var(--accent-blue)] hover:text-white text-gray-300"
-              }`}>
+              <button className="px-4 py-2 rounded-lg transition-all duration-300 flex items-center space-x-2 hover:bg-[var(--accent-blue)] hover:text-white text-gray-300">
                 <ArrowLeft className="w-4 h-4" />
                 <span>العودة للرئيسية</span>
               </button>
             </Link>
-            {location !== "/ai-chat" && (
-              <Link href="/ai-chat">
-                <button className="px-4 py-2 rounded-lg transition-all duration-300 flex items-center space-x-2 hover:bg-[var(--accent-purple)] hover:text-white text-gray-300">
-                  <Bot className="w-4 h-4" />
-                  <span>الذكاء الاصطناعي</span>
-                </button>
-              </Link>
-            )}
           </div>
         </div>
       </div>

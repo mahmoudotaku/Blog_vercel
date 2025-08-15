@@ -1,8 +1,8 @@
-# Personal Portfolio Website with AI Chat
+# Personal Portfolio Website
 
 ## Overview
 
-This is a minimalist personal portfolio website for "mahmoudotaku24" built with a modern full-stack architecture. The application features a dark-themed React frontend with an elegant card design matching the user's reference image, an Express.js backend, and an integrated AI chatbot powered by Google's Gemini AI. The site serves as a personal showcase with colorful social media buttons and an interactive AI chat assistant.
+This is a minimalist personal portfolio website for "mahmoudotaku24" built with a modern React architecture. The application features a dark-themed React frontend with an elegant card design matching the user's reference image and a simple Express.js backend. The site serves as a personal showcase with colorful social media buttons and clean design.
 
 ## System Architecture
 
@@ -17,9 +17,8 @@ This is a minimalist personal portfolio website for "mahmoudotaku24" built with 
 ### Backend Architecture
 - **Runtime**: Node.js with Express.js framework
 - **Language**: TypeScript with ES modules
-- **Database**: PostgreSQL with Drizzle ORM (configured but currently using in-memory storage)
-- **Session Management**: Memory-based storage with plans for PostgreSQL sessions
-- **API Integration**: Google Gemini AI for chat functionality
+- **Database**: PostgreSQL with Drizzle ORM (configured but currently minimal storage)
+- **API**: Basic health check endpoint for monitoring
 
 ### Development Tools
 - **Build System**: Vite for frontend, esbuild for backend bundling
@@ -28,27 +27,18 @@ This is a minimalist personal portfolio website for "mahmoudotaku24" built with 
 
 ## Key Components
 
-### 1. Chat System
-- **AI Integration**: Google Gemini AI with Arabic language support
-- **Message Storage**: In-memory storage with database schema ready for persistence
-- **Real-time UI**: Responsive chat interface with message history
-- **Error Handling**: Comprehensive error handling for API failures and rate limits
-
-### 2. UI Components
+### 1. UI Components
 - **Design System**: Complete set of reusable components based on Radix UI
 - **Theme**: Custom dark theme with CSS variables and multiple accent colors
 - **Responsive Design**: Mobile-first approach with responsive navigation
 - **Animations**: Smooth transitions and hover effects throughout
 
-### 3. Database Schema
-- **Users Table**: Basic user management structure (ready for authentication)
-- **Chat Messages Table**: Stores conversation history with timestamps and sender identification
+### 2. Database Schema
+- **Users Table**: Basic user management structure (ready for future authentication)
 - **Migration Support**: Drizzle Kit configured for database migrations
 
-### 4. API Structure
-- **Chat Endpoints**: 
-  - `POST /api/chat` - Send message to AI and get response
-  - `GET /api/chat/history` - Retrieve chat message history
+### 3. API Structure
+- **Health Endpoint**: `GET /api/health` - Basic health check for monitoring
 - **Error Handling**: Centralized error handling with proper HTTP status codes
 - **Logging**: Request/response logging for API debugging
 
@@ -98,11 +88,20 @@ This is a minimalist personal portfolio website for "mahmoudotaku24" built with 
 - **Database**: Drizzle configured for PostgreSQL with connection pooling
 - **AI Service**: Requires valid Google Gemini API key
 
+## Deployment
+
+### Vercel Configuration
+- Configured for static site deployment on Vercel
+- Optimized build process using Vite
+- Ready for GitHub integration and automatic deployments
+
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
+User requested removal of AI chat functionality to keep site minimal.
 
 ## Changelog
 
 Changelog:
-- June 29, 2025. Initial setup
+- June 29, 2025: Initial setup
+- August 15, 2025: Removed AI chat functionality, added Vercel deployment configuration
