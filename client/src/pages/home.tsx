@@ -1,5 +1,4 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
 import animeProfilePath from "@assets/5811940880590948241_1751205245212.jpg";
 import { 
   SiLinkedin, 
@@ -8,8 +7,7 @@ import {
   SiFacebook, 
   SiGithub 
 } from "react-icons/si";
-import { Bot, Sparkles, Code, GraduationCap } from "lucide-react";
-import { Link } from "wouter";
+import { Sparkles, Code, GraduationCap } from "lucide-react";
 
 export default function Home() {
   const socialLinks = [
@@ -18,35 +16,35 @@ export default function Home() {
       url: "https://www.linkedin.com/in/محمود-الباشا-7a6a15319/",
       icon: SiLinkedin,
       color: "gradient-linkedin",
-      label: "Gravida posuere"
+      label: "محمود الباشا"
     },
     {
       name: "Instagram", 
       url: "https://www.instagram.com/mahmoudotaku24/",
       icon: SiInstagram,
       color: "gradient-instagram",
-      label: "Mattis urna amet"
+      label: "mahmoudotaku24"
     },
     {
       name: "X (Twitter)",
       url: "https://x.com/Mahmoud_Otaku24", 
       icon: SiX,
       color: "gradient-twitter",
-      label: "Arcu lorem"
+      label: "Mahmoud_Otaku24"
     },
     {
       name: "Facebook",
       url: "https://www.facebook.com/profile.php?id=61554155240416",
       icon: SiFacebook, 
       color: "gradient-facebook",
-      label: "Laoreet vulputat"
+      label: "محمود الباشا"
     },
     {
       name: "GitHub",
       url: "https://github.com/Clowns-gang",
       icon: SiGithub,
       color: "gradient-github",
-      label: "Code & Projects"
+      label: "Clowns-gang"
     }
   ];
 
@@ -109,18 +107,7 @@ export default function Home() {
                 })}
               </div>
 
-              {/* AI Chat Button */}
-              <Link href="/ai-chat">
-                <Button className="gradient-gemini w-full h-12 rounded-full text-white font-medium hover:scale-105 transition-all duration-300 group relative overflow-hidden">
-                  <span className="relative z-10 flex items-center justify-between w-full px-4">
-                    <span>تحدث مع الذكاء الاصطناعي</span>
-                    <div className="w-6 h-6 rounded-full bg-white/20 flex items-center justify-center group-hover:bg-white/30 transition-colors duration-300">
-                      <Bot className="text-xs" />
-                    </div>
-                  </span>
-                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000"></div>
-                </Button>
-              </Link>
+
             </CardContent>
           </Card>
 
