@@ -50,16 +50,13 @@ export default function Home() {
 
   return (
     <div className="min-h-screen relative overflow-hidden">
-      {/* Background Pattern */}
-      <div className="absolute inset-0 pattern-dots opacity-20"></div>
+
       
       {/* Main Content */}
       <div className="relative z-10 flex items-center justify-center min-h-screen py-12">
         <div className="max-w-md mx-auto px-4">
           {/* Profile Card - Matching Reference Design */}
-          <Card className="profile-card rounded-3xl p-8 transform hover:scale-105 transition-all duration-700 animate-float relative overflow-hidden">
-            {/* Shimmer Effect */}
-            <div className="absolute inset-0 shimmer opacity-30"></div>
+          <Card className="profile-card rounded-3xl p-8 relative overflow-hidden">
             
             <CardContent className="relative z-10 text-center">
               {/* Profile Image */}
@@ -96,10 +93,10 @@ export default function Home() {
                       href={social.url} 
                       target="_blank" 
                       rel="noopener noreferrer"
-                      className={`social-button ${social.color} w-full h-12 rounded-full flex items-center justify-between px-4 text-white text-sm font-medium group`}
+                      className={`${social.color} w-full h-12 rounded-full flex items-center justify-between px-4 text-white text-sm font-medium`}
                     >
                       <span>{social.label}</span>
-                      <div className="w-6 h-6 rounded-full bg-white/20 flex items-center justify-center group-hover:bg-white/30 transition-colors duration-300">
+                      <div className="w-6 h-6 rounded-full bg-white/20 flex items-center justify-center">
                         <IconComponent className="text-xs" />
                       </div>
                     </a>
@@ -120,11 +117,7 @@ export default function Home() {
         </div>
       </div>
 
-      {/* Floating Elements */}
-      <div className="absolute top-20 left-10 w-2 h-2 bg-blue-500/30 rounded-full animate-pulse-slow"></div>
-      <div className="absolute top-40 right-16 w-1 h-1 bg-purple-500/40 rounded-full animate-pulse-slow" style={{animationDelay: '1s'}}></div>
-      <div className="absolute bottom-32 left-20 w-1.5 h-1.5 bg-green-500/20 rounded-full animate-pulse-slow" style={{animationDelay: '2s'}}></div>
-      <div className="absolute bottom-20 right-8 w-1 h-1 bg-red-500/30 rounded-full animate-pulse-slow" style={{animationDelay: '0.5s'}}></div>
+
     </div>
   );
 }
